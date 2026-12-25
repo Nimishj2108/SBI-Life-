@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sbi-blue: #014C90;
+  --color-sbi-navy: #08275E;
+  --color-sbi-magenta: #B00061;
+  --color-sbi-purple: #771065;
+  --color-sbi-cyan: #00A9E0;
+  --color-sbi-bg: #F5F7FA;
+  --color-sbi-table: #EEF1F4;
+  --color-sbi-text: #162135;
+  --color-sbi-border: #C6D1DB;
+  --color-sbi-positive: #168453;
+  --color-sbi-warning: #D58A18;
+
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --font-serif-math: "Times New Roman", Times, Georgia, serif;
+  --font-devanagari: "Noto Sans Devanagari", "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #162135;
+    background-color: #EEF3F7;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  :focus-visible {
+    outline: 2px solid #014C90;
+    outline-offset: 2px;
+  }
+}
+
+.font-math {
+  font-family: "Times New Roman", Times, Georgia, serif;
+}
+
+.font-hindi {
+  font-family: "Noto Sans Devanagari", "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft modern fintech elevation — matching clean white floating cards */
+.fintech-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(8, 39, 94, 0.03), 0 10px 28px rgba(8, 39, 94, 0.05);
+}
+
+.fintech-card-hover {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.fintech-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(8, 39, 94, 0.05), 0 16px 34px rgba(8, 39, 94, 0.08);
+}
+
+.fintech-shell {
+  background: #FFFFFF;
+  border-radius: 28px;
+  box-shadow: 0 24px 64px rgba(8, 39, 94, 0.09);
+}
+
+/* Sleek modern range sliders */
+input[type="range"].sbi-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: #E2E8F0;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type="range"].sbi-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #014C90;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(1, 76, 144, 0.35);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].sbi-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.14);
+  background: #08275E;
+}
+
+input[type="range"].sbi-slider.magenta::-webkit-slider-thumb {
+  background: #B00061;
+  box-shadow: 0 2px 8px rgba(176, 0, 97, 0.35);
+}
+
+input[type="range"].sbi-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #014C90;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(1, 76, 144, 0.35);
+  cursor: pointer;
+}
+
+/* Security pattern for beneficiary digital pass */
+.certificate-pattern {
+  background-color: #FFFFFF;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(1, 76, 144, 0.05) 0%, transparent 45%),
+    radial-gradient(circle at 88% 82%, rgba(119, 16, 101, 0.05) 0%, transparent 45%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(1, 76, 144, 0.018) 0px,
+      rgba(1, 76, 144, 0.018) 1px,
+      transparent 1px,
+      transparent 14px
+    );
+}
+
+.paper-shadow {
+  box-shadow: 0 4px 12px rgba(8, 39, 94, 0.04), 0 18px 40px rgba(8, 39, 94, 0.07);
+}
+
+.record-mode-lock {
+  overflow: hidden !important;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.record-mode-lock::-webkit-scrollbar {
+  display: none;
+}
+.cursor-hidden,
+.cursor-hidden * {
+  cursor: none !important;
+}
+
+@keyframes gentleWave {
+  0%, 100% { transform: translateX(0px); }
+  50% { transform: translateX(-18px); }
+}
+
+.animate-wave {
+  animation: gentleWave 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SBI Life | Protection Compass",
+  "description": "Concept prototype for SBI Life IdeationX 3.0 by Team Prompt!Please (Delhi Technological University) — From Policy Purchase to Actual Protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
